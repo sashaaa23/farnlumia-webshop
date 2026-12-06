@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Dein kleines Abenteuer | Farnlumia</title>
+        <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Zum Inhalt springen</a>
+
+        <!-- KOPFBEREICH UND NAVIGATION -->
+        <header>
+            <div class="wrap top">
+                <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"> Farnlumia</a>
+                <nav aria-label="Hauptnavigation">
+                    <a href="index.html" aria-current="page">Start</a>
+                    <a href="produkt.html">Das Spiel</a>
+                    <a href="about.html">Über uns</a>
+                    <a href="warenkorb.html">Warenkorb</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- SEITENINHALT -->
+        <main id="main" tabindex="-1" class="wrap">
+
+            <section class="hero">
+                <div>
+                    <p class="eyebrow">COZY ADVENTURE · PC & MAC</p>
+                    <h1>Ein Tal voller kleiner Wunder.</h1>
+                    <p class="lead">
+                        Entdecke Farnlumia, ein gemütliches Abenteuerspiel ohne Zeitdruck. Pflanze deinen
+                        Garten, erkunde verwunschene Wälder und bringe ein vergessenes Dorf zum Leuchten.
+                    </p>
+                    <div class="actions">
+                        <a class="btn" href="produkt.html">Spiel entdecken</a>
+                        <a class="secondary" href="warenkorb.html">Zum Warenkorb</a>
+                    </div>
+                    <p>Einmalig 19,90 € · Keine Abos · Offline spielbar</p>
+                </div>
+                <figure>
+                    <img src="assets/valley.svg" alt="Illustration eines Waldtals mit einem kleinen Haus, Bergen und goldenem Abendlicht">
+                    <figcaption>Illustration der Spielwelt</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2>Dein Abenteuer, dein Tempo</h2>
+                <div class="cards">
+
+                    <article>
+                        <span class="eyebrow">01 · ENTDECKEN</span>
+                        <h3>Verborgene Pfade</h3>
+                        <p>Erkunde Wälder und finde kleine Schätze.</p>
+                    </article>
+
+                    <article>
+                        <span class="eyebrow">02 · GESTALTEN</span>
+                        <h3>Ein eigenes Zuhause</h3>
+                        <p>Gestalte Haus und Garten ganz nach deinem Geschmack.</p>
+                    </article>
+
+                    <article>
+                        <span class="eyebrow">03 · ENTSPANNEN</span>
+                        <h3>Ohne Zeitdruck</h3>
+                        <p>Spiele in deinem eigenen Rhythmus.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>Ein Klang aus Farnlumia</h2>
+                <p>Unser kurzes, selbst erstelltes Klanglogo: drei aufsteigende Töne (C5, E5, G5).</p>
+                <button data-sound> Klanglogo abspielen</button>
+                <p id="soundstatus" role="status"></p>
+            </section>
+        </main>
+
+        <!-- FUSSZEILE – Links und Unternehmensname -->
+        <footer>
+            <div class="wrap">
+                <p><strong>Farnlumia Studio</strong> · Wien, Österreich</p>
+                <nav aria-label="Rechtliche Informationen">
+                    <a href="medien.html">Medien & Rechte</a>
+                    <a href="lizenz.html">Lizenz & Rücktritt</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                    <a href="kontakt.html">Kontakt</a>
+                    <a href="impressum.html">Impressum</a>
+                    <a href="barrierefreiheit.html">Barrierefreiheit</a>
+                    <button type="button" id="privacy">Datenschutzeinstellungen</button>
+                </nav>
+                <small>© 2026 Farnlumia Studio</small>
+            </div>
+        </footer>
+
+        <!-- DATENSCHUTZEINSTELLUNGEN -->
+        <section id="consent" class="consent" aria-labelledby="consent-title" hidden>
+            <h2 id="consent-title">Datenschutzeinstellungen</h2>
+            <p>
+                Wir verwenden lokalen Speicher für deine Auswahl und den Warenkorb.
+            </p>
+            <div class="actions">
+                <button id="reject">Nur notwendige Funktionen</button>
+                <button id="accept">Optionale Analyse erlauben</button>
+            </div>
+            <a href="datenschutz.html">Mehr zum Datenschutz</a>
+        </section>
+        <div id="notice" role="status" class="sr"></div>
+    </body>
+</html>

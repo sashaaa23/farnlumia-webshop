@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>Medien und Rechte | Farnlumia</title>
+        <link href="assets/mark.svg" rel="icon" type="image/svg+xml"/>
+        <link href="style.css" rel="stylesheet"/>
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Zum Inhalt springen</a>
+
+        <!-- KOPFBEREICH UND NAVIGATION -->
+        <header>
+            <div class="wrap top">
+                <a class="brand" href="index.html"><img alt="" height="42" src="assets/mark.svg" width="42"/> Farnlumia</a>
+                <nav aria-label="Hauptnavigation">
+                    <a href="index.html">Start</a>
+                    <a href="produkt.html">Das Spiel</a>
+                    <a href="about.html">Über uns</a>
+                    <a href="warenkorb.html">Warenkorb</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- SEITENINHALT -->
+        <main class="wrap" id="main" tabindex="-1">
+            <h1>Medien &amp; Urheberrecht</h1>
+            <p>
+                Alle projektspezifischen Medien wurden für Farnlumia mit KI-Unterstützung und programmatischer
+                Erstellung entwickelt. Es wurden keine fremden Spielscreenshots, Musikaufnahmen oder externen
+                Bildbibliotheken verwendet.
+            </p>
+            <div class="panel">
+                <h2>Medienverzeichnis</h2>
+                <dl>
+                    <dt>Marken</dt>
+                    <dd>Alle Marken sowie auch viele der technischen Abschnitte wurden mittels ChatGPT generiert. Da OpenAI keine urheberrechtlichen Ansprüche auf diese KI-generierten Inhalte erhebt, beansprucht Farnlumia Studio die Nutzungsrechte. Eine Weitergabe oder Vervielfältigung durch Dritte ist nicht gestattet.</dd>
+                    <dt>Texte und Layout</dt>
+                    <dd>
+                        Für das Projekt erstellt, keine übernommenen Fremdtexte.
+                    </dd>
+                    <dt>Schrift</dt>
+                    <dd>
+                        Systemschrift Georgia und system-ui.
+                        Darstellung durch lokal vorhandene Betriebssystemschriften.
+                    </dd>
+                </dl>
+            </div>
+        </main>
+
+        <!-- FUSSZEILE – Links und Unternehmensname -->
+        <footer>
+            <div class="wrap">
+                <p><strong>Farnlumia Studio</strong> · Wien, Österreich</p>
+                <nav aria-label="Rechtliche Informationen">
+                    <a href="medien.html">Medien &amp; Rechte</a>
+                    <a href="lizenz.html">Lizenz &amp; Rücktritt</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                    <a href="kontakt.html">Kontakt</a>
+                    <a href="impressum.html">Impressum</a>
+                    <a href="barrierefreiheit.html">Barrierefreiheit</a>
+                    <button id="privacy" type="button">Datenschutzeinstellungen</button>
+                </nav>
+                <small>© 2026 Farnlumia Studio</small>
+            </div>
+        </footer>
+
+        <!-- DATENSCHUTZEINSTELLUNGEN -->
+        <section aria-labelledby="consent-title" class="consent" hidden="" id="consent">
+            <h2 id="consent-title">Datenschutzeinstellungen</h2>
+            <p>
+                Wir verwenden lokalen Speicher für deine Auswahl und den Warenkorb.
+            </p>
+            <div class="actions">
+                <button id="reject">Nur notwendige Funktionen</button>
+                <button id="accept">Optionale Analyse erlauben</button>
+            </div>
+            <a href="datenschutz.html">Mehr zum Datenschutz</a>
+        </section>
+        <div class="sr" id="notice" role="status"></div>
+    </body>
+</html>

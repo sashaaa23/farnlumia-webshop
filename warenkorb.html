@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Warenkorb | Farnlumia</title>
+        <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Zum Inhalt springen</a>
+
+        <!-- KOPFBEREICH UND NAVIGATION -->
+        <header>
+            <div class="wrap top">
+                <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"> Farnlumia</a>
+                <nav aria-label="Hauptnavigation">
+                    <a href="index.html">Start</a>
+                    <a href="produkt.html">Das Spiel</a>
+                    <a href="about.html">Über uns</a>
+                    <a href="warenkorb.html" aria-current="page">Warenkorb</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- SEITENINHALT -->
+        <main id="main" tabindex="-1" class="wrap">
+            <h1>Warenkorb</h1>
+            <section id="basket" class="panel">
+                <h2>Deine Bestellung</h2>
+                <p id="items"></p>
+                <button id="remove">Spiel entfernen</button>
+                <p><strong id="total"></strong></p>
+                <a href="produkt.html">Zur Produktseite</a>
+            </section>
+
+            <form id="checkout" class="panel">
+                <h2>Bestellung abschließen</h2>
+                <p>Farnlumia Standard-Edition, digitaler Download. Zahlungsart: Karte. Derzeit keine Kartenzahlung verfügbar.</p>
+                <label for="email">E-Mail (Pflichtfeld)</label>
+                <input id="email" type="email" value="kunde@example.invalid" required autocomplete="off">
+                <label class="check"><input type="checkbox" required> Ich habe die <span><a href="lizenz.html">Lizenzbedingungen und Rücktrittsinformationen</a> gelesen.</span></label>
+                <label class="check"><input type="checkbox" id="early"> Ich wünsche die sofortige Bereitstellung vor Ende der 14-tägigen Rücktrittsfrist und nehme zur Kenntnis, dass ich bei Beginn der Vertragserfüllung unter den gesetzlichen Voraussetzungen mein Rücktrittsrecht verliere.</label>
+                <button id="order" type="submit">Zahlungspflichtig bestellen</button>
+                <p id="result" role="status"></p>
+            </form>
+
+            <section class="panel">
+                <h2>Rücktritt</h2>
+                <p>Hier findest du das Formular zur Ausübung des Rücktrittsrechts.</p>
+                <a class="secondary" href="ruecktritt.html">Vom Vertrag zurücktreten</a>
+            </section>
+        </main>
+
+        <!-- FUSSZEILE – Links und Unternehmensname -->
+        <footer>
+            <div class="wrap">
+                <p><strong>Farnlumia Studio</strong> · Wien, Österreich</p>
+                <nav aria-label="Rechtliche Informationen">
+                    <a href="medien.html">Medien & Rechte</a>
+                    <a href="lizenz.html">Lizenz & Rücktritt</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                    <a href="kontakt.html">Kontakt</a>
+                    <a href="impressum.html">Impressum</a>
+                    <a href="barrierefreiheit.html">Barrierefreiheit</a>
+                    <button type="button" id="privacy">Datenschutzeinstellungen</button>
+                </nav>
+                <small>© 2026 Farnlumia Studio</small>
+            </div>
+        </footer>
+
+        <!-- DATENSCHUTZEINSTELLUNGEN -->
+        <section id="consent" class="consent" aria-labelledby="consent-title" hidden>
+            <h2 id="consent-title">Datenschutzeinstellungen</h2>
+            <p>
+                Wir verwenden lokalen Speicher für deine Auswahl und den Warenkorb.
+            </p>
+            <div class="actions">
+                <button id="reject">Nur notwendige Funktionen</button>
+                <button id="accept">Optionale Analyse erlauben</button>
+            </div>
+            <a href="datenschutz.html">Mehr zum Datenschutz</a>
+        </section>
+        <div id="notice" role="status" class="sr"></div>
+    </body>
+</html>

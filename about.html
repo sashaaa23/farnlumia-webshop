@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>Über uns | Farnlumia</title>
+        <link href="assets/mark.svg" rel="icon" type="image/svg+xml"/>
+        <link href="style.css" rel="stylesheet"/>
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Zum Inhalt springen</a>
+
+        <!-- KOPFBEREICH UND NAVIGATION -->
+        <header>
+            <div class="wrap top">
+                <a class="brand" href="index.html"><img alt="" height="42" src="assets/mark.svg" width="42"/> Farnlumia</a>
+                <nav aria-label="Hauptnavigation">
+                    <a href="index.html">Start</a>
+                    <a href="produkt.html">Das Spiel</a>
+                    <a aria-current="page" href="about.html">Über uns</a>
+                    <a href="warenkorb.html">Warenkorb</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- SEITENINHALT -->
+        <main class="wrap" id="main" tabindex="-1">
+            <h1>Über Farnlumia Studio</h1>
+            <p class="lead">Wir entwickeln kleine Welten für große Auszeiten.</p>
+
+            <section class="panel">
+                <h2>Unser Unternehmen</h2>
+                <p>
+                    Unabhängiges Spiele-Studio in Wien, gegründet 2026. Sechs Mitarbeitende.
+                    Zielgruppe: Jugendliche und Erwachsene, die entspannte Spiele mögen. Geschäftsmodell:
+                    einmaliger Downloadkauf für 19,90 €, ohne Werbungen oder Abonnement.
+                </p>
+            </section>
+            <h2>Unsere drei Markenformen</h2>
+            <div class="cards">
+
+                <article>
+                    <h3>Wortmarke</h3>
+                    <p class="wordmark">Farnlumia</p>
+                    <p>Farn steht für Natur, Lumia erinnert an Licht. Das Fantasiewort verbindet Wald und Geborgenheit.</p>
+                    <p>Nizza-Klasse 9.</p>
+                </article>
+
+                <article>
+                    <h3>Klangmarke</h3>
+                    <button data-sound="">Klangmarke abspielen</button>
+                    <p>
+                        Drei aufsteigende Töne C5 – E5 – G5, je 0,3 Sekunden, mit sanfter Hüllkurve. Die
+                        Tonfolge vermittelt Aufbruch.
+                    </p>
+                    <p>Nizza-Klasse 9. </p>
+                </article>
+
+                <article>
+                    <h3>Bewegungsmarke</h3>
+                    <div aria-hidden="true" class="motion-stage" id="motion-stage">
+                        <svg height="120" viewbox="0 0 180 120" width="180">
+                            <path class="motion-leaf" d="M65 93Q125 67 117 28Q69 31 65 93Z" fill="#e9cf8b"></path>
+                            <path class="motion-leaf" d="M65 93L117 28M82 72L77 54M95 56L111 54" fill="none" stroke="#244c3c" stroke-width="3"></path>
+                            <circle class="motion-light" cx="125" cy="25" fill="#fff3cf" r="6"></circle>
+                        </svg>
+                    </div>
+                    <button id="motion-play" type="button">Bewegungsmarke abspielen</button>
+                    <p id="motion-status" role="status"></p>
+                    <p>
+                        Ein Lichtpunkt steigt vom unteren linken Rand auf, schwingt nach rechts
+                        und enthüllt ein goldenes Farnblatt.
+                    </p>
+                    <p>Nizza-Klasse 9.</p>
+                </article>
+            </div>
+        </main>
+
+        <!-- FUSSZEILE – Links und Unternehmensname -->
+        <footer>
+            <div class="wrap">
+                <p><strong>Farnlumia Studio</strong> · Wien, Österreich</p>
+                <nav aria-label="Rechtliche Informationen">
+                    <a href="medien.html">Medien &amp; Rechte</a>
+                    <a href="lizenz.html">Lizenz &amp; Rücktritt</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                    <a href="kontakt.html">Kontakt</a>
+                    <a href="impressum.html">Impressum</a>
+                    <a href="barrierefreiheit.html">Barrierefreiheit</a>
+                    <button id="privacy" type="button">Datenschutzeinstellungen</button>
+                </nav>
+                <small>© 2026 Farnlumia Studio</small>
+            </div>
+        </footer>
+
+        <!-- DATENSCHUTZEINSTELLUNGEN -->
+        <section aria-labelledby="consent-title" class="consent" hidden="" id="consent">
+            <h2 id="consent-title">Datenschutzeinstellungen</h2>
+            <p>
+                Wir verwenden lokalen Speicher für deine Auswahl und den Warenkorb.
+            </p>
+            <div class="actions">
+                <button id="reject">Nur notwendige Funktionen</button>
+                <button id="accept">Optionale Analyse erlauben</button>
+            </div>
+            <a href="datenschutz.html">Mehr zum Datenschutz</a>
+        </section>
+        <div class="sr" id="notice" role="status"></div>
+    </body>
+</html>
