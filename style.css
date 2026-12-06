@@ -378,3 +378,55 @@ section {
         animation: none;
     }
 }
+
+/* Tabelle für Urheberrechte */
+
+.medientabelle {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #b6c2b1;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+/* Tabellenüberschriften */
+
+.medientabelle th {
+    background-color: #244c3c;
+    color: white;
+    padding: 16px;
+    text-align: left;
+}
+
+/* Tabellenzellen */
+
+.medientabelle td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #cbd3c4;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+/* Abwechselnde Hintergrundfarben */
+
+.medientabelle tbody tr:nth-child(odd) {
+    background-color: #fdfcf7;
+}
+
+.medientabelle tbody tr:nth-child(even) {
+    background-color: #e4eadc;
+}
+
+/* Erste Spalte fett darstellen */
+
+.medientabelle td:first-child {
+    font-weight: 600;
+}
+
+/* Letzte Trennlinie entfernen */
+
+.medientabelle tr:last-child td {
+    border-bottom: none;
+}
